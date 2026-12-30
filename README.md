@@ -1,4 +1,8 @@
-﻿# LimitTheNet
+
+ <img width="1598" height="1004" alt="Unbenannt" src="https://github.com/user-attachments/assets/656bd093-78b9-43aa-9062-4f06ff4efbec" />
+
+ 
+# LimitTheNet
 
 Lokales Windows-Desktop-Tool (VB.NET WinForms, x64, Zielplattform Windows 10/11) als
 NetLimiter-Alternative: pro-Programm-Bandbreitenlimits (Download/Upload-Cap in MB/s und
