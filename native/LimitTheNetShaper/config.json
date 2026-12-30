@@ -1,0 +1,8 @@
+﻿{
+  "mode": "fail-open",
+  "shaper": "auto",
+  "pipeName": "LimitTheNet.Shaper",
+  "expectedDllSha256": "",
+  "expectedSysSha256": "",
+  "requireSignedDriver": true
+}
